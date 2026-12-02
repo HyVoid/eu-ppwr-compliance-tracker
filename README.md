@@ -1,5 +1,3 @@
-[ 🌐 عربي ](README.ar.md) | [ 🇩🇪 Deutsch ](README.de.md) | [ 🇫🇷 Français ](README.fr.md) | [ 🇳🇱 Nederlands ](README.nl.md) | [ 🇪🇸 Español ](README.sp.md) | [ 🇬🇧 English ](README.md)
-
 # EU PPWR Packaging Compliance Checklist & Excel Template (Regulation EU 2025/40): Free Online Calculator, Recycled Content Tracker & EU DoC Readiness Tool
 
 <img width="1920" height="790" alt="EU PPWR Packaging Compliance Checklist Excel Template and Free Online Void Space & Recycled Content Calculator Dashboard" src="https://github.com/user-attachments/assets/04c079b8-821c-4b40-857f-cc654a9e34f7" />
