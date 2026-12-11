@@ -1,167 +1,178 @@
-# EU PPWR Packaging Compliance Checklist & Excel Template (Regulation EU 2025/40): Free Online Calculator, Recycled Content Tracker & EU DoC Readiness Tool
+# EU PPWR Packaging Compliance Checklist & Excel Template (Regulation EU 2025/40): Recycled Content, Void-Space & EU DoC Readiness Tracker
 
-<img width="1920" height="790" alt="EU PPWR Packaging Compliance Checklist Excel Template and Free Online Void Space & Recycled Content Calculator Dashboard" src="https://github.com/user-attachments/assets/04c079b8-821c-4b40-857f-cc654a9e34f7" />
+<img width="1920" height="790" alt="EU PPWR Packaging Compliance Checklist Excel Template and Interactive Workflow Demo Dashboard" src="https://github.com/user-attachments/assets/04c079b8-821c-4b40-857f-cc654a9e34f7" />
 
 ![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)
-![Platform](https://img.shields.io/badge/Platform-Web%20Browser%20%7C%20Microsoft%20Excel%20(.xlsx)-217346.svg)
+![Format](https://img.shields.io/badge/Format-Microsoft%20Excel%20(.xlsx)%20%7C%20Browser%20Demo-217346.svg)
 ![Regulation](https://img.shields.io/badge/Regulation-EU%20PPWR%20(EU)%202025%2F40-003399.svg)
-![Tool Type](https://img.shields.io/badge/Tool-Packaging%20Compliance%20Checklist%20%26%20Calculator-2251FF.svg)
+![Tool Type](https://img.shields.io/badge/Tool-Packaging%20Compliance%20Checklist%20%26%20Tracker-2251FF.svg)
 
-**The EU PPWR Packaging Compliance Data & Evidence Tracker is a ready-to-use, free online packaging compliance calculator (interactive HTML web app) and downloadable Microsoft Excel checklist template (`.xlsx`) purpose-built for Regulation (EU) 2025/40 (Packaging and Packaging Waste Regulation). Designed for both first-time beginners and regulatory teams, it comes pre-loaded with 23 automated compliance audit rules to help EU importers, Amazon/e-commerce sellers, brand owners, and packaging engineers collect supplier material declarations, calculate packaging empty space (void space) ratios, verify Post-Consumer Recycled (PCR) plastic targets, screen 100 ppm heavy metal and food-contact PFAS limits, and generate audit-ready Annex VII Technical Documentation for your EU Declaration of Conformity (EU DoC).**
+**The EU PPWR Packaging Compliance Data & Evidence Tracker is a structured Microsoft Excel compliance workbook (`.xlsx`) paired with an interactive browser workflow demo, purpose-built for Regulation (EU) 2025/40 (Packaging and Packaging Waste Regulation).** Designed for EU importers, cross-border e-commerce sellers, brand owners, packaging engineers, and regulatory teams, the Excel workbook comes pre-loaded with 23 automated compliance audit rules to organize Packaging Bills of Materials (BOM), screen supplier material declarations, check packaging empty-space (void-space) ratios and Post-Consumer Recycled (PCR) plastic targets, track 100 ppm heavy-metal and food-contact PFAS limits, manage CAPA remediation, and verify Annex VII readiness before signing an EU Declaration of Conformity (EU DoC).
 
-> **Choose your starting mode (Zero-Install Browser Sandbox vs. Multi-SKU Excel System):**
+> **Try the workflow:** [Open the Interactive Workflow Demo](https://hyvoid.github.io/eu-ppwr-compliance-tracker/) — Explore a representative EU PPWR compliance sequence in your browser (test weight tolerances, empty-space ratio checks, and an illustrative EU DoC readiness preview). This browser trial demonstrates the problem-solving process; it does not include the full multi-SKU workbook, 23-rule audit engine, or evidence management system.
 >
-> - 🌐 **[Launch the Free Online EU PPWR Compliance Calculator & Interactive Web Sandbox (Zero-Install HTML Tool)](https://hyvoid.github.io/eu-ppwr-compliance-tracker/)** — Test packaging weight tolerances, run instant empty-space ratio checks, and preview the EU DoC readiness workflow directly in your browser. Free to use immediately with zero registration.
-> - 📥 **[Download the Ready-to-Use EU PPWR Compliance Excel Template (.xlsx Workbook with 23 Built-In Audit Rules)](https://theseusworkshop.com/l/kbsrhr?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=eu-ppwr-compliance-tracker)** — Get the full 6-sheet Microsoft Excel compliance system to manage up to **50 products and 500 packaging components** offline. Paste your raw supplier data and let pre-built dynamic formulas flag compliance gaps, track CAPA deadlines, and calculate laboratory testing budgets automatically.
+> **Use the Excel workbook:** [Get the Full EU PPWR Compliance Excel Workbook (`.xlsx`)](https://theseusworkshop.com/l/kbsrhr?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=eu-ppwr-compliance-tracker) — Download the complete 6-sheet, zero-macro Microsoft Excel system built to manage up to **50 products, 500 packaging components, 1,000 supplier intake records, and 1,000 CAPA gaps** locally with dynamic array formulas.
 
 ---
 
-## What It Helps You Track: EU PPWR Compliance Pain Points & Automated Excel Solutions
+## Browser Demo vs. Full Excel Workbook (`.xlsx`) at a Glance
 
-Complying with the **EU Packaging and Packaging Waste Regulation (PPWR - EU 2025/40)** requires connecting raw factory packaging specs to verified laboratory proof. The table below maps the most common supply-chain compliance bottlenecks to the automated calculators and tracking tables inside this toolkit:
+This product is delivered as a single full-featured Microsoft Excel workbook (`.xlsx`), accompanied by a limited GitHub Pages browser trial experience. The browser demo lets you step through a simplified version of the compliance logic before committing to a workbook, while all complete multi-SKU tracking, automated 23-rule screening, CAPA remediation, cost roll-ups, and Annex VII indexing take place inside the Excel file.
 
-| EU PPWR Compliance Pain Point (Searchable Issue) | Commercial Risk & Customs / Audit Bottleneck | What This PPWR Checklist & Calculator Automates (Key Metrics & Fields) |
+| Capability / Component | Browser Demo (GitHub Pages) | Full Excel Workbook (`.xlsx`) |
 | :--- | :--- | :--- |
-| **Messy Packaging Bill of Materials (BOM) Across Suppliers** | Inability to trace which factory supplies which bottle, cap, carton, or shipping mailer across primary, secondary, and transport packaging tiers. | **Product-to-Packaging BOM Traceability Register:** Links each product SKU to unique component IDs, packaging tiers (sales, grouped, e-commerce transport), polymer/material codes, and supplier contacts. |
-| **Incomplete Supplier Packaging Questionnaires** | Contract manufacturers return partial Excel sheets missing resin grades, gram weights, recycled content percentages, or **Safety Data Sheet (SDS)** IDs. | **Automated Supplier Data Completeness Screening:** Highlights missing component weights, box dimensions, **Post-Consumer Recycled (PCR)** ratios, and absent chemical declarations instantly upon data paste. |
-| **Unverified 100 ppm Heavy Metals, PFAS & Void-Space Limits** | Accepting a vendor's word that packaging is "compliant" without checking quantitative lab values against **100 ppm heavy metal limits**, **PFAS bans**, or the **50% maximum empty space ratio**. | **23 Pre-Built PPWR Rule & Void-Space Calculators:** Automatically compares declared chemical concentrations, **packaging empty space ratios**, and component weight sums against **Regulation (EU) 2025/40** legal thresholds. |
-| **Treating a Filled Spreadsheet Cell as Legal Proof** | Assuming a typed certificate number guarantees compliance without checking if the **ISO/IEC 17025 test report PDF** is expired or belongs to another material. | **Dual-State Evidence Audit Architecture:** Separates automated Excel formula checks from mandatory human reviewer sign-off on supplier certificates, chain-of-custody proofs, and lab reports. |
-| **Lost Compliance Fixes & Missed Shipment Deadlines** | Failed lab tests and missing PCR certificates get buried in email threads, stalling **EU Declaration of Conformity (EU DoC)** sign-off before product launch. | **CAPA & Compliance Gap Action Tracker:** Assigns every failed check to a specific owner with a due date, remediation task, and a hard **EU DoC-Blocking Indicator**. |
-| **Unpredictable Lab Testing & Packaging Redesign Costs** | Emergency third-party chemical testing and last-minute box resizing blow past product launch budgets. | **Compliance Testing & Remediation Cost Roll-Up:** Tracks quoted laboratory testing fees and corrective-action expenses per packaging part, rolling up total financial exposure by SKU. |
+| **Role & Best For** | Limited trial experience for exploring how the compliance logic works | Complete operational compliance system for real multi-SKU portfolios |
+| **Local / Offline Execution** | Runs in a web browser; test with synthetic data only (see Privacy Notice) | Runs locally in Microsoft 365 / Excel 2021–2024 with full file ownership |
+| **Save & Reuse Project Data** | Illustrative session preview only; not a persistent compliance repository | Save, version, and reuse across product lines and audit cycles |
+| **Packaging BOM & Supplier Intake** | Simplified single-item / bounded sample inputs | Full relational registers for up to **50 SKUs, 500 components, and 1,000 intake rows** |
+| **23 Built-In PPWR Audit Rules** | Representative threshold & void-space checks only | All **23 automated rules** across weights, void space, PCR, heavy metals, and PFAS |
+| **Dual-State Evidence Verification** | Conceptual workflow preview | Dedicated automated formula columns separated from manual expert review columns (`I:L`) |
+| **CAPA Action Log & Cost Roll-Up** | — | Full **CAPA tracker** (up to 1,000 gaps) with owners, SLAs, lab quotes, and DoC blockers |
+| **Annex VII & EU DoC Stage-Gate Dashboard** | Illustrative readiness preview | Automated SKU-level **3-gate readiness dashboard** and prioritized gap queue |
+| **Access** | [Open Browser Trial Experience](https://hyvoid.github.io/eu-ppwr-compliance-tracker/) | [Get the Excel Workbook](https://theseusworkshop.com/l/kbsrhr?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=eu-ppwr-compliance-tracker) |
 
 ---
 
-## Quick Start Tutorial: How to Audit EU PPWR Packaging Compliance in 4 Steps
+## What It Helps You Track
 
-You do not need to memorize hundreds of pages of European legal text or build complex spreadsheet macros from scratch. Follow this 4-step workflow to audit your packaging against **Regulation (EU) 2025/40**:
+Complying with **Regulation (EU) 2025/40 (EU PPWR)** requires connecting raw factory packaging specifications to verified laboratory proof and closed corrective actions. The table below maps the operational problems handled by the Excel workbook to its actual tracking structures and compliance decisions:
 
-### Step 1: Set Your EU PPWR Regulatory Thresholds & Audit Baseline
-**Action:** **[Open the Free Browser-Based EU PPWR Compliance Calculator](https://hyvoid.github.io/eu-ppwr-compliance-tracker/)** (or open Sheet `01_Rule_Parameter_Register` in the Excel template) to lock in your audit baseline.
-- Review the pre-configured **Regulation (EU) 2025/40** thresholds: **heavy metal limits (Lead, Cadmium, Mercury, Hexavalent Chromium <= 100 ppm)**, **food-contact PFAS restrictions**, **2030/2040 Post-Consumer Recycled (PCR) plastic targets**, and the **50% maximum empty space (void space) ratio** for e-commerce and transport packaging.
-- Set your assessment date, reporting currency, exchange rate, and allowed **mass-balance weight tolerance** (e.g., 2% variance between total assembly weight and individual sub-components).
-
-### Step 2: Paste Your Packaging BOM & Supplier Material Declarations
-**Action:** Enter your **Packaging Bill of Materials (BOM)** into `02_Product_Packaging_Register` and paste vendor submissions into `03_Manufacturer_Data_Intake`.
-- Log each SKU across **primary (sales), secondary (grouped), and tertiary (transport / e-commerce parcel) packaging levels**.
-- Paste supplier-reported gram weights, material categories (plastic, paper/board, glass, metal, composite), **PCR recycled content percentages**, heavy-metal / PFAS lab values, and testing cost quotes.
-- Record external document reference IDs for **Supplier Declarations of Compliance**, **ISO/IEC 17025 laboratory test reports**, and **Safety Data Sheets (SDS)**.
-
-### Step 3: Run Automated Rule Diagnostics & Assign CAPA Remediation Owners
-**Action:** Let the built-in screening engine check your data in `04_Data_Quality_Evidence_Check` and log exceptions into `05_Compliance_Gap_Action_Log`.
-- Check instant diagnostic flags for missing mandatory fields, **mass-balance weight contradictions**, **void-space ratio breaches above 50%**, chemical limit violations, and unlinked evidence files.
-- Route every flagged risk into the **CAPA & Open Gap Log**: assign a responsible team member, define the required lab re-test or supplier document, set a target SLA deadline, and flag whether the issue blocks **EU Declaration of Conformity (EU DoC)** sign-off.
-- Complete the human review column after verifying that the underlying PDF test reports match the exact packaging component and resin grade.
-
-### Step 4: Generate Your Annex VII Readiness Summary & Upgrade to the Automated Excel Workbook
-**Action:** Check `06_Compliance_Status_Doc_Index` to confirm your product passes all three stage-gates (**100% data completeness**, **approved human evidence review**, and **zero open DoC-blocking CAPAs**) before signing your **EU Declaration of Conformity**.
-- **Why switch from the web sandbox to the downloadable Excel template?** While EU PPWR compliance logic involves intricate legal thresholds and multi-tier weight reconciliations, you do not need to figure out the math yourself. **[Download the Complete EU PPWR Compliance Excel Workbook (.xlsx Template with 23 Built-In Rules)](https://theseusworkshop.com/l/kbsrhr?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=eu-ppwr-compliance-tracker)** to get a turnkey local system where **all 23 regulatory audit rules and dynamic array formulas (`LET`, `XLOOKUP`, `FILTER`) are already pre-built and linked**.
-- **Zero Formula Dragging for Beginners:** The Excel workbook uses self-expanding dynamic array formulas that update automatically as soon as you paste your data. **You never even have to double-click a cell corner or drag formulas down a column.** Simply download the `.xlsx` file to your computer, paste your own product and supplier data into the intake tables, and immediately get clear, visual pass/fail compliance diagnostics and financial cost roll-ups to guide your business decisions.
-
----
-
-## Manual Spreadsheets vs. Structured EU PPWR Compliance Tracker (Comparison)
-
-| Packaging Compliance Task & Audit Step | Manual Excel Sheets & Email Threads (Without This Tool) | Structured EU PPWR Compliance Excel System (With This Tracker) |
+| EU PPWR Compliance Problem / Question | What the Excel Workbook Handles | Compliance Output or Decision Supported |
 | :--- | :--- | :--- |
-| **Supplier Packaging Questionnaire Collection** | Teams waste hours fixing broken vendor spreadsheets, inconsistent plastic naming (PET vs. rPET), and unmapped SKU codes by hand. | Standardized **Manufacturer Data Intake** tables and unique Component IDs enforce a strict, copy-paste-ready data schema across all factories. |
-| **Regulatory Rule & Threshold Calculation** | Beginners must read legal text and write fragile `IF` or `VLOOKUP` formulas that break whenever rows are added or copied. | **23 Pre-Built PPWR Audit Rules** powered by native dynamic arrays calculate compliance automatically—**zero formula dragging or double-clicking required**. |
-| **ISO/IEC 17025 Lab Report & PCR Certificate Linking** | A heavy-metal test report or **RecyClass / ISCC PLUS certificate** is accidentally linked to the wrong packaging layer or an old bottle design. | Relational IDs across `02_Product_Packaging_Register` and `03_Manufacturer_Data_Intake` lock every PDF document ID to a specific SKU, packaging tier, and vendor. |
-| **Mass-Balance Weight & 50% Void-Space Checks** | Component sub-weights that fail to add up to the declared total weight—or e-commerce boxes exceeding **50% empty space**—slip past manual spot checks. | Automated tolerance checks immediately flag **mass-balance discrepancies (e.g., >2% variance)**, **>50% void-space ratios**, and **>100 ppm heavy metal values**. |
-| **Separating Data Entry from Legal Verification** | A populated spreadsheet cell is mistaken for legal proof that the packaging complies with **Regulation (EU) 2025/40**. | Dedicated columns split **Automated Formula Screening** from **Human Expert Evidence Review**, ensuring someone verifies the actual PDF certificate before sign-off. |
-| **CAPA Remediation & EU DoC Sign-Off Control** | Missing **PFAS declarations** get forgotten in email chains, or executives sign the **EU Declaration of Conformity** while critical risks remain open. | Built-in **CAPA Action Log** and **Stage-Gated Readiness Controls** block final **Annex VII & EU DoC sign-off** until all blocking compliance gaps are closed. |
+| **Fragmented Packaging BOMs Across Suppliers** | **Product-to-Packaging BOM Register (`02_Product_Packaging_Register`):** Links each product SKU to unique component IDs, packaging tiers (sales/primary, grouped/secondary, transport/e-commerce), material codes, and manufacturers. | Component-level traceability across every packaging layer and factory before customs or marketplace inspection. |
+| **Incomplete Supplier Packaging Questionnaires** | **Standardized Manufacturer Data Intake (`03_Manufacturer_Data_Intake`):** Captures gram weights, dimensions, Post-Consumer Recycled (PCR) ratios, substance test values, Safety Data Sheet (SDS) IDs, and document references. | Immediate detection of missing mandatory fields, unmapped components, and incomplete vendor submissions. |
+| **Unchecked 100 ppm Heavy Metals, PFAS & 50% Void-Space Limits** | **23 Pre-Built PPWR Audit Rules (`01_Rule_Parameter_Register` + `04_Data_Quality_Evidence_Check`):** Evaluates declared heavy metals (Pb, Cd, Hg, Cr(VI)), food-contact PFAS declarations, PCR fields, weight mass balance, and packaging empty-space ratios against configurable thresholds. | Clear pass/review flags showing which packaging components breach quantitative **Regulation (EU) 2025/40** limits. |
+| **Confusing a Typed Cell with Verified Legal Proof** | **Dual-State Evidence Audit Architecture (`04_Data_Quality_Evidence_Check`):** Keeps automated formula checks physically separate from manual human reviewer sign-off columns (`I:L`) for ISO/IEC 17025 lab reports and PCR certificates. | Clear distinction between *"supplier entered a number/ID"* and *"a qualified reviewer verified the actual PDF document."* |
+| **Buried Compliance Fixes & Missed Launch Dates** | **CAPA & Compliance Gap Action Log (`05_Compliance_Gap_Action_Log`):** Assigns failed checks and rejected documents to named owners with remediation tasks, SLA deadlines, and explicit **EU DoC-Blocker** flags. | Accountable remediation tracking that prevents unresolved non-conformities from stalling shipment release. |
+| **Unpredictable Lab Testing & Packaging Redesign Costs** | **Compliance Cost Roll-Up (`05_Compliance_Gap_Action_Log` + `06_Compliance_Status_Doc_Index`):** Captures quoted laboratory testing fees and corrective-action expenses per packaging component and rolls them up by SKU. | Transparent visibility into remediation budget exposure before committing to re-testing or packaging redesign. |
 
 ---
 
-## Who This Is For: Target Roles & Searchable Software/Template Scenarios
+## Quick Start Workflow
 
-This toolkit serves professionals looking for a practical **EU PPWR compliance software alternative, Excel checklist template, or packaging audit calculator** without paying $20,000+ per year for enterprise PLM/ERP software:
+Follow this 4-step workflow in the Excel workbook to move from raw supplier packaging data to an audit-ready **Annex VII** and **EU DoC** readiness decision:
 
-- **Cross-Border E-Commerce Sellers (Amazon FBA Europe, Shopify DTC) & EU Importers — *PPWR Readiness Checklist & EAR Audit Template*:** Quickly organize overseas factory packaging records, prove due diligence to **EU Authorized Representatives (EAR)** and customs authorities, and prevent marketplace listing suspensions under **Regulation (EU) 2025/40**.
-- **Packaging Engineers & Packaging Technologists — *Packaging BOM Manager & Empty Space (Void-Space) Calculator Template*:** Evaluate primary, secondary, and e-commerce transport packaging specs, verify **mass-balance weight tolerances**, calculate **50% maximum void-space ratios**, and document **packaging minimisation** compliance during structural design.
-- **Regulatory Affairs Managers & Product Compliance Officers — *Annex VII Technical Documentation & EU DoC Readiness Tracker*:** Standardize **Annex VII technical file** indices, audit supplier declarations against **23 built-in PPWR rules**, separate automated formula screening from human expert review, and enforce strict stage-gates before **EU Declaration of Conformity (EU DoC)** sign-off.
-- **Supplier Quality Assurance (SQA) & Sourcing/Procurement Managers — *Supplier Packaging Declaration Questionnaire & CAPA Tracker*:** Onboard contract manufacturers with a standardized data-intake sheet, track overdue **ISO/IEC 17025 lab reports** and **PCR recycled content certificates**, manage **Corrective and Preventive Actions (CAPA)**, and forecast chemical testing budgets.
-- **ESG, Sustainability & Packaging Compliance Consultants — *Client PPWR Gap-Analysis Audit Tool & Deliverable Workbook*:** Run live client diagnostics using the **[Free Online PPWR Web Calculator](https://hyvoid.github.io/eu-ppwr-compliance-tracker/)**, then deliver the **[Multi-SKU Excel Compliance Workbook (.xlsx)](https://theseusworkshop.com/l/kbsrhr?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=eu-ppwr-compliance-tracker)** as a repeatable turnkey system for ongoing portfolio management.
+### Step 1: Configure EU PPWR Thresholds & Audit Baseline
+Open `01_Rule_Parameter_Register` to establish your assessment date, reporting currency, exchange rate, and allowed **mass-balance weight tolerance** (for example, a 2% allowed variance between declared total assembly weight and the sum of sub-components). Review the pre-configured **Regulation (EU) 2025/40** parameters, including **100 ppm heavy metal limits**, **food-contact PFAS controls**, **2030/2040 PCR plastic targets**, and the **50% maximum empty-space (void-space) ratio**.
 
-**Scope & Legal Boundary:** This tool is an operational data-validation and evidence-tracking system. It does not replace formal legal advice, accredited **ISO/IEC 17025 laboratory testing**, official regulatory rulings, or the statutory obligations of economic operators placing packaged goods on the European Union market.
+### Step 2: Register Your Packaging BOM & Paste Supplier Declarations
+Enter your product SKUs and packaging components in `02_Product_Packaging_Register` across **primary (sales), secondary (grouped), and tertiary (transport / e-commerce)** tiers. Paste factory submissions into `03_Manufacturer_Data_Intake`, including gram weights, dimensions, material categories, PCR percentages, heavy-metal/PFAS test values, testing cost quotes, and external repository IDs for **Supplier Declarations of Compliance**, **ISO/IEC 17025 test reports**, and **SDS files**.
 
----
+### Step 3: Review Automated 23-Rule Diagnostics, Verify PDFs & Log CAPAs
+Inspect `04_Data_Quality_Evidence_Check` to review automated formula diagnostics for missing fields, mass-balance mismatches, void-space breaches above 50%, threshold exceedances, and unlinked evidence references. Complete the dedicated manual **Expert Evidence Review** columns (`I:L`) after checking the underlying PDF reports. Route every failed check or rejected certificate into `05_Compliance_Gap_Action_Log` with an owner, target SLA date, quoted lab or redesign cost, and **EU DoC-Blocker** flag.
 
-## How to Comply with EU PPWR (EU 2025/40): High-Frequency Industry Use Cases & Audit Scenarios
+### Step 4: Verify Three-Gate Annex VII & EU DoC Readiness
+Open `06_Compliance_Status_Doc_Index` to review SKU-level compliance status, open blockers, testing cost exposure, and your **Annex VII** technical documentation index. Confirm that a product passes all three stage-gates—**100% data completeness**, **approved human evidence review**, and **zero open DoC-blocking CAPAs**—before signing your **EU Declaration of Conformity (EU DoC)**.
 
-Businesses across consumer goods, food & beverage, cosmetics, electronics, and e-commerce fulfillment use this **EU PPWR Packaging Compliance Checklist & Excel Template** to handle four high-risk operational scenarios:
-
-### 1. Amazon FBA & EU Customs Pre-Shipment Annex VII Technical File Audits
-EU importers, non-EU exporters, and online marketplace sellers must maintain complete **Annex VII Technical Documentation** and a signed **EU Declaration of Conformity (EU DoC)** for inspection by market surveillance authorities, customs officials, or **EU Authorized Representatives (EAR)**. This workbook turns scattered factory PDFs and email attachments into a structured, SKU-level compliance index before inventory ships.
-
-### 2. Post-Consumer Recycled (PCR) Plastic Content & EPR Fee Verification
-Meeting mandatory **2030 and 2040 PCR recycled content targets** for contact-sensitive and non-contact plastic packaging—and reporting accurate weights for **Extended Producer Responsibility (EPR)** eco-modulation fees—requires component-level traceability. The tracker flags any plastic part claiming PCR content that lacks a linked chain-of-custody certificate (such as **RecyClass** or **ISCC PLUS**).
-
-### 3. E-Commerce Parcel & Transport Packaging 50% Empty Space (Void Space) Calculation
-Under **Regulation (EU) 2025/40**, grouped, transport, and e-commerce shipping packaging must meet strict **packaging minimisation** criteria, capping the **maximum empty space (void space) ratio at 50%** (including bubble wrap, air pillows, and paper void fill). Packaging and fulfillment teams use the built-in calculator to check box-to-product volume ratios and trigger box-resizing CAPAs when void ratios exceed legal limits.
-
-### 4. PFAS Food-Contact Restrictions & 100 ppm Heavy Metal Lab Report Tracking
-Proving that Lead, Cadmium, Mercury, and Hexavalent Chromium remain under the **100 ppm sum concentration limit**—and that food-contact paper, board, and plastic packaging complies with **EU PFAS thresholds**—requires strict document version control. The system separates raw chemical test numbers from human certificate review and tracks re-testing quotes whenever supplier lab reports expire.
+> **What you can try in the browser vs. what requires Excel:** You can use the **[Interactive Workflow Demo](https://hyvoid.github.io/eu-ppwr-compliance-tracker/)** to walk through a simplified example of Step 1 and Step 3 (testing weight tolerances, void-space ratio checks, and a sample readiness preview). Multi-SKU BOM registration, bulk supplier data intake, all 23 dynamic-array audit rules, separate human evidence review tracking, CAPA cost roll-ups, and the full Annex VII index require the **[Excel Workbook (`.xlsx`)](https://theseusworkshop.com/l/kbsrhr?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=eu-ppwr-compliance-tracker)**.
 
 ---
 
-## The Business Logic & Methodology: 4 Hidden Commercial Blind Spots That Cause Beginners to Fail Packaging Audits
+## The Business Logic & Methodology
 
-You do not need a background in European environmental law or advanced Excel engineering to understand the commercial risk of packaging compliance: **if you sell products in the European Union and cannot prove your packaging follows Regulation (EU) 2025/40, your shipments can be held at customs, delisted by online marketplaces, or hit with heavy regulatory fines.**
+### The Industry Logic Behind EU PPWR Compliance (and 4 Costly Blind Spots)
 
-Most small and mid-sized businesses fail EU packaging audits because they fall into **four hidden commercial decision blind spots**. Here is how the pre-built business logic inside this tool protects your business, explained in plain English:
+> **Core operational principle:** *In EU packaging compliance, having supplier numbers typed into a spreadsheet is not the same as holding verified legal proof—and a single unverified component can legally block an entire product's EU Declaration of Conformity.*
 
-### Blind Spot 1: "Our factory filled out every cell in the spreadsheet, so our packaging data is accurate."
-- **The Real-World Commercial Trap:** Factory reps often guess numbers just to finish your questionnaire quickly. For instance, a supplier states that a cosmetic box assembly weighs **20 grams total**, then lists **15 grams** for the main bottle and **3 grams** for the cap and label. Because every cell has a number in it, a basic spreadsheet marks the row "Complete." In reality, the parts only add up to **18 grams**—leaving a **10% unexplained weight error** that invalidates your legal filing.
-- **How This Tool Protects You (Automated Mass-Balance & 23-Rule Screening):** You enter your packaging parts once in `02_Product_Packaging_Register` and paste supplier numbers into `03_Manufacturer_Data_Intake`. The workbook's **23 built-in audit rules** immediately check the math behind the scenes. If the sum of the parts differs from the total weight by more than your allowed margin (such as 2%), or if a chemical number crosses legal limits, the sheet flags the contradiction automatically—before you waste money on lab tests or sign legal paperwork.
+Organizations preparing for **Regulation (EU) 2025/40** often fail audits not because they lack spreadsheets, but because their tracking process falls into four recurring operational blind spots:
 
-### Blind Spot 2: "We saved the supplier's lab test PDF in our shared drive, so we are legally covered."
-- **The Real-World Commercial Trap:** Having a PDF file in a folder does not mean it legally covers the product you are shipping today. Suppliers routinely send expired test reports, certificates for a different plastic resin, or lab results that belong to another customer's packaging.
-- **How This Tool Protects You (Two-Step Check: Computer Formula + Human Verification):** Sheet `04_Data_Quality_Evidence_Check` splits verification into two separate columns. First, automated formulas check whether the numbers and document IDs are complete and within legal limits. Second, a dedicated **Expert Evidence Review** column requires a person on your team to open the PDF, confirm it matches that exact component, and mark it **"Approved."** You never confuse *"a file name is typed in a cell"* with *"we have verified legal proof."*
+#### 1. The "Filled Cell = Accurate Data" Blind Spot
+- **What happens in practice:** A supplier returns a packaging questionnaire with every cell filled in. For example, they declare that a cosmetic packaging assembly weighs **20 grams total**, then list **15 grams** for the main bottle and **3 grams** for the cap and label.
+- **Why the common approach fails:** Basic checklists only test whether cells are non-blank, marking the row "Complete" without reconciling sub-component weights against declared totals.
+- **The consequence:** In this example, the parts only sum to **18 grams**—leaving a **10% unexplained weight discrepancy** that compromises EPR reporting and technical file accuracy.
+- **How this workbook addresses it:** `04_Data_Quality_Evidence_Check` runs automated **mass-balance reconciliation** and quantitative threshold checks against your configured parameters in `01_Rule_Parameter_Register`, flagging weight contradictions and threshold breaches immediately upon intake.
 
-### Blind Spot 3: "We found a missing certificate and emailed the supplier—now we just wait."
-- **The Real-World Commercial Trap:** During a busy product launch, emails asking factories for missing heavy-metal reports or updated recycled-plastic certificates quickly get buried. Three weeks later, inventory is ready to leave the port, nobody remembers which packaging issues are still unresolved, and management is blindsided by thousands of dollars in emergency laboratory testing fees.
-- **How This Tool Protects You (Turning Problems into Tracked Tasks, Deadlines & Budgets):** Every time a packaging component fails an automated check or a PDF report is rejected, you log it into `05_Compliance_Gap_Action_Log`. Each issue gets a named owner, a hard deadline, a quoted testing or redesign cost, and a **"DoC Blocker"** tag. Management can see every open compliance risk and the exact dollar cost required to fix it in one place.
+#### 2. The "PDF in the Shared Drive" Blind Spot
+- **What happens in practice:** A team collects supplier lab reports in a shared folder and pastes filenames into a tracking sheet, assuming the component is now legally covered.
+- **Why the common approach fails:** File presence does not verify validity. Suppliers routinely send expired **ISO/IEC 17025** reports, certificates covering a different polymer grade, or test results from an older packaging revision.
+- **The consequence:** Market surveillance authorities or EU Authorized Representatives (EAR) reject the technical file during inspection because the evidence does not match the shipped packaging.
+- **How this workbook addresses it:** `04_Data_Quality_Evidence_Check` enforces a **dual-state verification boundary**, keeping automated formula screening separate from manual **Expert Evidence Review** columns (`I:L`) so a record cannot be treated as verified until a human reviewer confirms the actual PDF scope and validity.
 
-### Blind Spot 4: "Our compliance sheet is 95% green, so we can sign the EU Declaration of Conformity and ship."
-- **The Real-World Commercial Trap:** Business owners often look at a "95% Complete" progress bar and assume a product is safe to launch. In EU regulatory law, **one single missing certificate or failed test on a 2-gram plastic cap legally blocks the entire product from receiving an EU Declaration of Conformity (EU DoC).** Signing that legal document while a blocking issue remains open exposes both the company and the individual signer to direct regulatory penalties.
-- **How This Tool Protects You (Stage-Gated Sign-Off Interlock):** The executive dashboard in `06_Compliance_Status_Doc_Index` acts like an industrial safety lock. It refuses to mark a product **"Ready for EU DoC Sign-Off"** just because most cells are filled. A product SKU only turns green when all three safety gates pass simultaneously: **(1) 100% of supplier data is complete, (2) 100% of evidence PDFs pass human review, AND (3) zero DoC-blocking corrective actions remain open.**
+#### 3. The "Sent an Email to the Factory" Blind Spot
+- **What happens in practice:** A missing PFAS declaration or expired PCR certificate is noticed during pre-production and followed up by email, then left outside the compliance tracker.
+- **Why the common approach fails:** Email threads do not track SLA deadlines, remediation ownership, or the financial impact of emergency laboratory re-testing.
+- **The consequence:** Open compliance gaps resurface right before port departure, causing shipment delays and unplanned emergency lab testing or box redesign costs.
+- **How this workbook addresses it:** `05_Compliance_Gap_Action_Log` converts every non-conformity into a tracked **CAPA item** with an assigned owner, due date, remediation cost quote, and explicit **DoC-Blocker** indicator rolled up by SKU.
 
-### Why Beginners Can Use This Immediately Without Knowing Formulas
-By turning a complex European regulation into a clear 5-step sequence—**1. List Packaging Parts → 2. Paste Supplier Numbers → 3. Auto-Check 23 Rules → 4. Confirm PDF Reports → 5. Close Blockers Before Sign-Off**—this template gives complete beginners the same risk-control structure used by seasoned regulatory auditors. Because all **23 compliance rules and dynamic array formulas are pre-built and auto-expanding**, you simply paste your data and read the automated decision feedback—no formula writing, no cell dragging, and no spreadsheet headaches.
-
----
-
-## About the EU PPWR Packaging Compliance Tracker & Theseus Workshop
-
-The **EU PPWR Packaging Compliance Data & Evidence Tracker** is an operational decision-support tool designed to help importers, brands, manufacturers, and compliance teams structure packaging BOM data, catch supplier data contradictions, manage corrective actions (CAPA), and assemble audit-ready technical records for **Regulation (EU) 2025/40**.
-
-By keeping a clean boundary between master BOM records, raw supplier inputs, automated 23-rule formula diagnostics, human evidence verification, CAPA cost tracking, and stage-gated sign-off reporting, this toolkit ensures your team always knows the difference between **having raw supplier numbers, holding verified legal proof, and achieving true market-access readiness**.
-
-### Explore More Out-of-the-Box Business & Compliance Toolkits
-This project is developed and maintained by **[Theseus Workshop — Lightweight Excel Operational Decision Tools, Pricing Models & Compliance Engines](https://theseusworkshop.com)**. We build zero-macro, dynamic-array Microsoft Excel templates and interactive web tools that turn complex engineering, financial, logistics, and regulatory rules into plug-and-play decision systems:
-
-- 🚀 **[Get the Full Multi-SKU EU PPWR Packaging Compliance & Supplier Evidence Excel Workbook (.xlsx) on Gumroad](https://theseusworkshop.com/l/kbsrhr?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=eu-ppwr-compliance-tracker)** — Instant download, pre-loaded with 23 automated PPWR audit rules, zero formula dragging required.
-- 🛠️ **[Browse All Ready-to-Use Excel Decision Toolkits, Financial Models & Engineering Calculators at TheseusWorkshop.com](https://theseusworkshop.com)** — Explore our complete library of plug-and-play business tools built for operators, founders, and technical teams.
+#### 4. The "95% Complete Means Ready to Ship" Blind Spot
+- **What happens in practice:** Teams look at a high overall completion percentage across a product's packaging components and proceed to sign the **EU Declaration of Conformity**.
+- **Why the common approach fails:** Progress bars average away critical legal blockers. Under **Regulation (EU) 2025/40**, a single missing certificate or failed heavy-metal test on a minor component (such as a 2-gram plastic cap) prevents the finished product from achieving compliance.
+- **The consequence:** Signing an EU DoC while a blocking gap remains open creates direct regulatory exposure for the economic operator and signatory.
+- **How this workbook addresses it:** `06_Compliance_Status_Doc_Index` applies a **three-gate readiness interlock**. A SKU only shows ready status when all three conditions pass simultaneously: **(1) 100% data completeness, (2) 100% approved human evidence review, and (3) zero open DoC-blocking CAPAs**.
 
 ---
 
-## Technical Details: Workbook Architecture, Formula Logic & Validation Rules
+### Why Understanding PPWR Rules Is Easy — But Applying Them Manually Breaks Down
 
-The Excel implementation uses six interconnected worksheets powered by modern Microsoft 365 dynamic array functions (`LET`, `FILTER`, `XLOOKUP`, `UNIQUE`, `SORT`, `COUNTIFS`, `SUMIFS`, `HSTACK`, and `CHOOSECOLS`) to support up to **50 products, 500 packaging components, 1,000 supplier intake records, and 1,000 compliance gaps**.
+Reading a single threshold—such as "heavy metals must not exceed 100 ppm" or "empty space must not exceed 50%"—is straightforward. Managing those rules across dozens of SKUs, multiple packaging tiers, and evolving supplier PDFs in an ad-hoc spreadsheet quickly breaks down because six operational variables must stay synchronized at once:
+
+| Interacting Factor | What Goes Wrong in a DIY Spreadsheet / Manual Process | How This Workbook Handles It |
+| :--- | :--- | :--- |
+| **Multi-Tier Packaging Hierarchy** | Primary, secondary, and e-commerce transport parts get mixed into flat rows, making SKU-level weight sums and material roll-ups fragile. | `02_Product_Packaging_Register` enforces stable SKU-to-Component IDs categorized by packaging tier and material group. |
+| **Changing Regulatory Parameters** | Thresholds (100 ppm metals, 50% void space, weight tolerances, currency rates) get hardcoded inside dozens of separate `IF` formulas that drift over time. | `01_Rule_Parameter_Register` centralizes all thresholds and tolerances so formulas pull parameters dynamically via lookup and `LET` logic. |
+| **Mass-Balance & Void-Space Math** | Sub-component weights and box-to-product volume ratios require manual recalculation every time a factory revises a carton or resin weight. | Dynamic array formulas (`LET`, `XLOOKUP`, `SUMIFS`) automatically recompute weight variance and empty-space ratios as rows are appended. |
+| **Evidence-to-Component Linkage** | A single lab test or **RecyClass / ISCC PLUS** certificate gets linked to the wrong SKU or remains marked "Pass" after a supplier changes materials. | Relational IDs tie every document reference in `03_Manufacturer_Data_Intake` to its exact component and separate formula checks from manual review in `04_Data_Quality_Evidence_Check`. |
+| **CAPA Remediation & Cost Visibility** | Failed checks, follow-up dates, and lab testing quotes live in separate emails or project trackers disconnected from compliance status. | `05_Compliance_Gap_Action_Log` links gaps directly to SKUs and components, tracking owners, SLAs, DoC blockers, and total testing/remediation costs. |
+| **Dynamic Summary Maintenance** | Adding new SKUs or supplier rows forces users to drag formulas down, repair broken ranges, and manually rebuild pivot tables before audits. | Modern Microsoft 365 dynamic arrays (`FILTER`, `UNIQUE`, `SORT`, `HSTACK`, `CHOOSECOLS`) spill updated diagnostics and SKU roll-ups automatically without formula dragging. |
+
+---
+
+### Everyday DIY Spreadsheets vs. This Workbook
+
+Manual spreadsheets can work for a handful of static items, but they require substantial ongoing maintenance once supplier documents and multi-tier packaging rules interact. Here is how common manual workflows compare to the structured workflow inside this workbook:
+
+| Real-World Challenge | Common DIY / Manual Approach | How This Workbook Handles It |
+| :--- | :--- | :--- |
+| **Collecting Supplier Packaging Specs** | Ad-hoc vendor sheets use inconsistent polymer names, mixed units, and unmapped SKU references that require manual cleanup before review. | Standardized intake tables (`02_Product_Packaging_Register` & `03_Manufacturer_Data_Intake`) enforce a repeatable, copy-paste-ready schema tied to unique Component IDs. |
+| **Screening Quantitative Limits** | Users maintain custom `IF` / `VLOOKUP` chains that break when rows are added or thresholds change, leaving edge cases unscreened. | **23 pre-built PPWR audit rules** evaluate mandatory fields, relational IDs, mass-balance tolerances, 100 ppm heavy metals, PFAS declarations, PCR fields, and 50% void-space ratios automatically. |
+| **Auditing Lab Reports & Certificates** | Typing a certificate number into a status column makes unverified documents appear "done," hiding expired or mismatched PDFs. | `04_Data_Quality_Evidence_Check` separates automated data screening from explicit manual reviewer sign-off columns (`I:L`), keeping human judgment visible and auditable. |
+| **Tracking Remediation & Budgets** | Follow-ups for missing test reports stay in email threads, leaving leadership unsure which issues block launch or what re-testing will cost. | `05_Compliance_Gap_Action_Log` centralizes CAPA owners, SLA due dates, DoC-blocking flags, and laboratory/redesign cost roll-ups per SKU. |
+| **Preparing Annex VII & EU DoC Sign-Off** | Teams manually assemble document lists right before shipment and risk signing the EU DoC based on incomplete progress percentages. | `06_Compliance_Status_Doc_Index` rolls up SKU readiness through a strict 3-gate interlock (Data Complete + Evidence Approved + Zero DoC Blockers) alongside an Annex VII document index. |
+
+---
+
+## Who This Is For & Supported Scenarios
+
+### Target Users & Roles
+
+This toolkit is built for teams seeking a practical **EU PPWR compliance checklist, Excel tracking workbook, and audit readiness system** without the cost and implementation overhead of enterprise PLM/ERP software:
+
+- **Cross-Border E-Commerce Sellers (Amazon FBA Europe, Shopify DTC) & EU Importers:** Organize overseas factory packaging records, demonstrate due diligence to **EU Authorized Representatives (EAR)** and customs authorities, and reduce marketplace listing suspension risks under **Regulation (EU) 2025/40**.
+- **Packaging Engineers & Packaging Technologists:** Manage primary, secondary, and e-commerce transport packaging BOMs, check **mass-balance weight tolerances**, verify **50% maximum void-space ratios**, and document **packaging minimisation** compliance.
+- **Regulatory Affairs Managers & Product Compliance Officers:** Standardize **Annex VII technical file** indices, audit supplier declarations against **23 built-in PPWR rules**, maintain separation between automated screening and expert review, and enforce stage-gates prior to **EU Declaration of Conformity (EU DoC)** sign-off.
+- **Supplier Quality Assurance (SQA) & Sourcing Managers:** Collect standardized vendor packaging declarations, track overdue **ISO/IEC 17025 lab reports** and **PCR chain-of-custody certificates**, manage CAPAs, and forecast testing budgets.
+- **ESG, Sustainability & Packaging Compliance Consultants:** Use the **[Interactive Workflow Demo](https://hyvoid.github.io/eu-ppwr-compliance-tracker/)** to illustrate PPWR audit logic with clients, and deploy the **[Excel Workbook (`.xlsx`)](https://theseusworkshop.com/l/kbsrhr?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=eu-ppwr-compliance-tracker)** for repeatable portfolio gap analysis.
+
+### Supported Industry Use Cases & Audit Scenarios
+
+1. **Amazon FBA & EU Customs Pre-Shipment Annex VII Technical File Audits:** Convert scattered supplier PDFs and email attachments into a structured, SKU-level compliance index before inventory ships to EU fulfillment centers or undergoes inspection by market surveillance authorities or **EU Authorized Representatives (EAR)**.
+2. **Post-Consumer Recycled (PCR) Plastic Content & EPR Eco-Modulation Verification:** Track component-level plastic weights and PCR declarations against **2030 and 2040 PCR targets**, flagging any PCR claim that lacks a linked chain-of-custody certificate (such as **RecyClass** or **ISCC PLUS**) or fails human review.
+3. **E-Commerce Parcel & Transport Packaging 50% Empty-Space (Void-Space) Screening:** Evaluate grouped, transport, and e-commerce shipping packaging against **Regulation (EU) 2025/40** packaging minimisation limits—capping the **maximum empty space ratio at 50%** (including void fill such as bubble wrap, air pillows, and paper)—and log box-resizing CAPAs when thresholds are exceeded.
+4. **PFAS Food-Contact Restrictions & 100 ppm Heavy Metal Lab Report Control:** Screen declared Lead, Cadmium, Mercury, and Hexavalent Chromium totals against the **100 ppm sum limit**, track food-contact PFAS declarations across paper, board, and plastic layers, and budget for re-testing when supplier lab reports expire.
+
+### Scope & Legal Boundary
+
+This tool is an operational data-validation, gap-tracking, and documentation-readiness system. It is **not** a substitute for formal legal counsel, accredited **ISO/IEC 17025 laboratory testing**, official regulatory rulings, or the statutory obligations of economic operators placing packaged goods on the EU market. Users remain responsible for verifying applicable legal exemptions, national EPR registrations, and the authenticity of underlying supplier certificates.
+
+---
+
+## Technical Details
+
+The Excel workbook uses six interconnected worksheets powered by modern Microsoft 365 dynamic array functions (`LET`, `FILTER`, `XLOOKUP`, `UNIQUE`, `SORT`, `COUNTIFS`, `SUMIFS`, `HSTACK`, and `CHOOSECOLS`), with zero VBA macros.
 
 | Worksheet Name | Primary Operational Function | Key Compliance Outputs |
 | :--- | :--- | :--- |
 | `01_Rule_Parameter_Register` | Maintain PPWR rule versions, regulatory thresholds, currency rates, and tolerances | Centralized regulatory baseline and assessment settings |
 | `02_Product_Packaging_Register` | Register product SKUs, packaging tiers (primary/secondary/transport), component IDs, and suppliers | Structured Packaging Bill of Materials (BOM) master data |
 | `03_Manufacturer_Data_Intake` | Capture supplier-submitted weights, dimensions, PCR recycled content, substance values, and doc IDs | Consolidated manufacturer technical declarations |
-| `04_Data_Quality_Evidence_Check` | Execute automated formula diagnostics alongside dedicated manual expert review columns | Automated data-quality flags + independent evidence review status |
+| `04_Data_Quality_Evidence_Check` | Execute automated formula diagnostics alongside dedicated manual expert review columns (`I:L`) | Automated data-quality flags + independent evidence review status |
 | `05_Compliance_Gap_Action_Log` | Track non-conformities, CAPA remediation owners, SLA deadlines, testing costs, and DoC blockers | Actionable CAPA register with financial cost roll-ups |
 | `06_Compliance_Status_Doc_Index` | Consolidate SKU-level readiness, Annex VII document references, EU DoC status, and open blockers | Executive compliance dashboard and prioritized gap queue |
 
 <details>
-<summary><strong>Click to expand: Detailed Data Flow, Capacity Specs, Formula Patterns (`LET`) & Validation Logic</strong></summary>
+<summary><strong>Click to expand: Data Flow, Capacity Specs, Browser Trial Boundary, Formula Patterns (<code>LET</code>) & Validation Rules</strong></summary>
 
-### Controlled 7-Stage Data Flow
+### Controlled 7-Stage Data Flow (Excel Workbook)
 
 1. **Configure Rules & Parameters (`01_Rule_Parameter_Register`):** Establish assessment date, rule-library version, heavy-metal/PFAS thresholds, void-space limits, and weight tolerances.
 2. **Register Products & Packaging BOM (`02_Product_Packaging_Register`):** Create stable component IDs linking products, packaging levels, materials, and responsible manufacturers.
@@ -170,6 +181,10 @@ The Excel implementation uses six interconnected worksheets powered by modern Mi
 5. **Conduct Expert Evidence Review (`04_Data_Quality_Evidence_Check`):** Record qualified human reviewer decisions verifying whether external test reports and certificates support the regulatory claim.
 6. **Log & Resolve CAPA Gaps (`05_Compliance_Gap_Action_Log`):** Assign remediation owners, deadlines, laboratory testing quotes, and EU DoC-blocking indicators.
 7. **Evaluate Product-Level Readiness (`06_Compliance_Status_Doc_Index`):** Consolidate data completeness, evidence approval, and open blockers before Annex VII technical file sign-off.
+
+### Browser Demo Technical Boundary
+
+The GitHub Pages site (`https://hyvoid.github.io/eu-ppwr-compliance-tracker/`) is a standalone client-side HTML trial experience intended solely to illustrate core PPWR logic (such as weight tolerance checks, empty-space ratio calculation, and an illustrative readiness view). It does not replicate the 6-sheet relational schema, the full 23-rule dynamic array engine, multi-SKU portfolio storage, or the CAPA financial roll-up implemented in the `.xlsx` workbook.
 
 ### Workbook Capacity & Excel Version Compatibility
 
@@ -185,13 +200,13 @@ The Excel implementation uses six interconnected worksheets powered by modern Mi
 
 ### Critical Implementation & Operational Safeguards
 
-1. **Keep Automated Checks Separate from Expert Review:** In `04_Data_Quality_Evidence_Check`, columns `I:L` are reserved exclusively for manual expert review inputs, while adjacent columns compute automated formula diagnostics. Never overwrite formula columns or treat automated "Pass" flags as a substitute for manual document inspection.
+1. **Keep Automated Checks Separate from Expert Review:** In `04_Data_Quality_Evidence_Check`, columns `I:L` are reserved exclusively for manual expert review inputs, while adjacent columns compute automated formula diagnostics. Do not overwrite formula columns or treat automated "Pass" flags as a substitute for manual document inspection.
 2. **Preserve Row Alignment Across Source and Review Tables:** Position-dependent formulas rely on stable row alignment between `02_Product_Packaging_Register`, `03_Manufacturer_Data_Intake`, and `04_Data_Quality_Evidence_Check`. Do not insert, delete, or sort rows mid-table without re-aligning dependent review records; always append new records at the bottom of the designated tables.
 3. **Protect Dynamic Array Spill Ranges:** Summary views use `FILTER`, `UNIQUE`, and `SORT` to spill multi-row outputs dynamically. Keep spill zones clear of manual text entry to avoid `#SPILL!` errors.
 
 ### Formula Reference: Parameterized Threshold Checks with `LET`
 
-The workbook uses `LET` to bind intermediate variables inside complex validation formulas, improving auditability and calculation speed:
+The workbook uses `LET` to bind intermediate variables inside validation formulas, improving auditability and calculation performance:
 
 ```excel
 =LET(
@@ -219,30 +234,56 @@ The workbook uses `LET` to bind intermediate variables inside complex validation
 
 ---
 
-## Other Decision-Support Tools in This Series
+## Questions, Feedback & Ongoing Product Updates
 
-* **[cars-702-705-flight-duty-time-tracker-excel](https://github.com/HyVoid/cars-702-705-flight-duty-time-tracker-excel)** — Which aviation compliance rule or operating constraint applies? — Interpret aviation compliance requirements into operational flight duty constraints.
-* **[Reckon-IIF-Converter](https://github.com/HyVoid/Reckon-IIF-Converter)** — How do we reduce accounting import and migration risk? — Convert CRM invoice exports into validated import-ready accounting file formats.
-* **[shopify-etsy-vat-calculator](https://github.com/HyVoid/shopify-etsy-vat-calculator)** — Can this month's multi-country VAT filing be submitted with confidence? — Calculate and validate monthly multi-country VAT liabilities across Shopify and Etsy transaction data.
+This product is maintained and improved through practical use and user feedback. If you use the tool, you can ask questions, suggest improvements, report issues, or follow product updates through the links below.
 
-## Questions, Feedback & Product Updates
+- **Questions & workflow fit:** [Ask a question](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
+- **Ideas & improvements:** [Suggest an improvement](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
+- **Report a bug or issue:** [Open the product issue form](https://github.com/HyVoid/eu-ppwr-compliance-tracker/issues) *(use the **Report a bug** issue form and include the workbook/tool version, workflow area, expected vs. actual result, and reproducible steps)*
+- **Product updates & changelog:** [Follow product updates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
 
-This repository is part of the Theseus Workshop collection of lightweight, reusable business decision-support tools. Feedback is welcome, including questions about how to use the workbook, workflow gaps, reproducible calculation problems, and ideas for improving the tool.
+_Privacy reminder: Share anonymized or synthetic data only. Do not upload confidential supplier declarations, ISO/IEC 17025 laboratory reports, unreleased packaging specifications, customer SKU lists, proprietary material formulations, credentials, or screenshots containing sensitive business records._
 
-- **Questions and usage help:** [Open a discussion](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
-- **Ideas and workflow suggestions:** [Share an idea](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
-- **Product updates:** [Follow product updates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
-- **Technical bugs:** Use the **Report a bug** issue form in this repository. Please include the workbook / tool version, the relevant workflow area, expected vs. actual result, and reproducible steps.
+---
 
+## About Theseus Workshop
 
-Do not submit confidential supplier declarations, laboratory reports, unreleased packaging specifications, customer SKU lists, or proprietary formulation / material data. Use invented component identifiers and synthetic evidence values.
+**Practical industry frameworks, simplified into everyday Excel tools.**
+
+Theseus Workshop turns established business and operational logic into practical, lightweight decision tools. Our focus is to make useful analysis accessible through familiar spreadsheets, with clear workflows and without unnecessary software complexity.
+
+- **Get this tool:** [EU PPWR Packaging Compliance Excel Workbook](https://theseusworkshop.com/l/kbsrhr?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=eu-ppwr-compliance-tracker)
+- **Browse all toolkits:** [Theseus Workshop](https://theseusworkshop.com)
+
+### Companion Tools
+
+- **[shopify-etsy-vat-calculator](https://github.com/HyVoid/shopify-etsy-vat-calculator)** — Calculate and validate monthly multi-country VAT liabilities across Shopify and Etsy transaction data for European e-commerce compliance.
+- **[cars-702-705-flight-duty-time-tracker-excel](https://github.com/HyVoid/cars-702-705-flight-duty-time-tracker-excel)** — Interpret regulatory aviation compliance rules into auditable operational flight duty time constraints.
+- **[Reckon-IIF-Converter](https://github.com/HyVoid/Reckon-IIF-Converter)** — Convert CRM invoice exports into validated, import-ready accounting file formats to reduce financial migration and reconciliation risk.
+
+---
 
 ## Privacy & Data Handling Notice
 
-Please use synthetic or adequately de-identified examples when reporting an issue. Do not publish raw workbooks, customer / supplier / employee / tenant / property / investor / production / payroll / transaction records, confidential commercial data, credentials, or screenshots containing sensitive information in public GitHub issues or discussions.
+Please use synthetic or adequately de-identified examples when reporting an issue or participating in public discussions. Do not publish raw workbooks, supplier or customer records, laboratory test reports, unreleased packaging specs, confidential commercial data, credentials, or screenshots containing sensitive information in public GitHub issues or discussions.
 
-For browser-based tools, do not infer data storage, transmission, or retention behavior from the user interface alone. Review the current implementation and applicable data-handling notes before testing with real business data. When uncertain, use synthetic data only.
+For browser-based tools (including the GitHub Pages workflow demo), do not infer data storage, transmission, or retention behavior from the user interface alone. Review the current implementation and applicable data-handling notes before testing with real business data. When uncertain, use synthetic data only.
 
 ## License
 
-This project is distributed under the **Apache License 2.0**. See [`LICENSE`](./LICENSE) for the full license text.
+The source files, documentation, and browser workflow demo in this repository are distributed under the **Apache License 2.0**. See [`LICENSE`](./LICENSE) for the full license text. The downloadable Excel workbook obtained through Theseus Workshop is governed by the access and license terms stated on its product page.
+
+---
+
+## Stay Connected with Theseus Workshop
+
+This workbook is part of a wider collection of practical tools for recurring business decisions. **Theseus Workshop** turns established business and industry logic into straightforward Excel tools that everyday operators can use—without unnecessary software complexity.
+
+If you would like to hear about new tools, practical workflow ideas, and updates from our work, you are welcome to follow along *(completely optional)*:
+
+1. **Browse all toolkits:** [Theseus Workshop](https://theseusworkshop.com)
+2. **Read the Journal:** [learn the magic here](https://blog.theseusworkshop.com/)
+3. **subscribe to our latest updates:** [let's see what's cool next](https://theseusworkshop.com/subscribe)
+
+Thank you again for being part of **Theseus Workshop**. We hope this workbook makes your packaging compliance tracking clearer, smoother, and more rewarding.
