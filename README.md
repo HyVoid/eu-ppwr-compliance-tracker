@@ -240,7 +240,7 @@ This product is maintained and improved through practical use and user feedback.
 
 - **Questions & workflow fit:** [Ask a question](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
 - **Ideas & improvements:** [Suggest an improvement](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
-- **Report a bug or issue:** [Open the product issue form](https://github.com/HyVoid/eu-ppwr-compliance-tracker/issues) *(use the **Report a bug** issue form and include the workbook/tool version, workflow area, expected vs. actual result, and reproducible steps)*
+- **Report a bug or issue:** [Open the product issue form](https://github.com/HyVoid/eu-ppwr-compliance-tracker/issues/new?template=bug-report.yml) *(use the **Report a bug** issue form and include the workbook/tool version, workflow area, expected vs. actual result, and reproducible steps)*
 - **Product updates & changelog:** [Follow product updates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
 
 _Privacy reminder: Share anonymized or synthetic data only. Do not upload confidential supplier declarations, ISO/IEC 17025 laboratory reports, unreleased packaging specifications, customer SKU lists, proprietary material formulations, credentials, or screenshots containing sensitive business records._
