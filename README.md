@@ -259,7 +259,7 @@ Theseus Workshop turns established business and operational logic into practical
 ### Companion Tools
 
 - **[shopify-etsy-vat-calculator](https://github.com/HyVoid/shopify-etsy-vat-calculator)** — Calculate and validate monthly multi-country VAT liabilities across Shopify and Etsy transaction data for European e-commerce compliance.
-- **[cars-702-705-flight-duty-time-tracker-excel](https://github.com/HyVoid/cars-702-705-flight-duty-time-tracker-excel)** — Interpret regulatory aviation compliance rules into auditable operational flight duty time constraints.
+- **[flight-duty-tracker](https://github.com/HyVoid/flight-duty-tracker)** — Interpret regulatory aviation compliance rules into auditable operational flight duty time constraints.
 - **[Reckon-IIF-Converter](https://github.com/HyVoid/Reckon-IIF-Converter)** — Convert CRM invoice exports into validated, import-ready accounting file formats to reduce financial migration and reconciliation risk.
 
 ---
