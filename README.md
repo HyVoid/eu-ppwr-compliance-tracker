@@ -9,9 +9,9 @@
 
 **The EU PPWR Packaging Compliance Data & Evidence Tracker is a structured Microsoft Excel compliance workbook (`.xlsx`) paired with an interactive browser workflow demo, purpose-built for Regulation (EU) 2025/40 (Packaging and Packaging Waste Regulation).** Designed for EU importers, cross-border e-commerce sellers, brand owners, packaging engineers, and regulatory teams, the Excel workbook comes pre-loaded with 23 automated compliance audit rules to organize Packaging Bills of Materials (BOM), screen supplier material declarations, check packaging empty-space (void-space) ratios and Post-Consumer Recycled (PCR) plastic targets, track 100 ppm heavy-metal and food-contact PFAS limits, manage CAPA remediation, and verify Annex VII readiness before signing an EU Declaration of Conformity (EU DoC).
 
-> **Try the workflow:** [Open the Interactive Workflow Demo](https://hyvoid.github.io/eu-ppwr-compliance-tracker/) — Explore a representative EU PPWR compliance sequence in your browser (test weight tolerances, empty-space ratio checks, and an illustrative EU DoC readiness preview). This browser trial demonstrates the problem-solving process; it does not include the full multi-SKU workbook, 23-rule audit engine, or evidence management system.
+> **Try the workflow:** [Open the Interactive Workflow Demo](https://hyvoid.github.io/eu-ppwr-compliance-tracker/). Explore a representative EU PPWR compliance sequence in your browser (test weight tolerances, empty-space ratio checks, and an illustrative EU DoC readiness preview). This browser trial demonstrates the problem-solving process; it does not include the full multi-SKU workbook, 23-rule audit engine, or evidence management system.
 >
-> **Use the Excel workbook:** [Get the Full EU PPWR Compliance Excel Workbook (`.xlsx`)](https://theseusworkshop.com/l/kbsrhr?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=eu-ppwr-compliance-tracker) — Download the complete 6-sheet, zero-macro Microsoft Excel system built to manage up to **50 products, 500 packaging components, 1,000 supplier intake records, and 1,000 CAPA gaps** locally with dynamic array formulas.
+> **Use the Excel workbook:** [Get the Full EU PPWR Compliance Excel Workbook (`.xlsx`)](https://theseusworkshop.com/l/kbsrhr?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=eu-ppwr-compliance-tracker). Download the complete 6-sheet, zero-macro Microsoft Excel system built to manage up to **50 products, 500 packaging components, 1,000 supplier intake records, and 1,000 CAPA gaps** locally with dynamic array formulas.
 
 ---
 
@@ -249,12 +249,13 @@ _Privacy reminder: Share anonymized or synthetic data only. Do not upload confid
 
 ## About Theseus Workshop
 
-**Practical industry frameworks, simplified into everyday Excel tools.**
+**Practical Tools for Clearer Business Decisions.**
 
-Theseus Workshop turns established business and operational logic into practical, lightweight decision tools. Our focus is to make useful analysis accessible through familiar spreadsheets, with clear workflows and without unnecessary software complexity.
+Theseus Workshop turns recurring operational and industry logic into editable, unlocked Excel workbooks and operational guides. We build focused spreadsheet systems for teams and independent operators who need traceable calculations in familiar tools.
 
-- **Get this tool:** [EU PPWR Packaging Compliance Excel Workbook](https://theseusworkshop.com/l/kbsrhr?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=eu-ppwr-compliance-tracker)
-- **Browse all toolkits:** [Theseus Workshop](https://theseusworkshop.com)
+- **Get this workbook:** [View EU PPWR & Packaging EPR Compliance Tracker in the Workshop](https://theseusworkshop.com/l/kbsrhr?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=eu-ppwr-compliance-tracker)
+- **Explore all nine domains on GitHub:** [Business Decision Toolbox](https://github.com/HyVoid/business-decision-toolbox)
+- **Publisher standards and background:** [About Theseus Workshop](https://github.com/HyVoid/HyVoid)
 
 ### Companion Tools
 
@@ -276,14 +277,19 @@ The source files, documentation, and browser workflow demo in this repository ar
 
 ---
 
-## Stay Connected with Theseus Workshop
+## Keep Thinking with Theseus Workshop
 
-This workbook is part of a wider collection of practical tools for recurring business decisions. **Theseus Workshop** turns established business and industry logic into straightforward Excel tools that everyday operators can use—without unnecessary software complexity.
+Every repository in Theseus Workshop documents the logic behind a recurring operational decision. Pick up where it helps most:
 
-If you would like to hear about new tools, practical workflow ideas, and updates from our work, you are welcome to follow along *(completely optional)*:
+1. **Put this method to work:** [View EU PPWR & Packaging EPR Compliance Tracker in the Workshop](https://theseusworkshop.com/l/kbsrhr?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=eu-ppwr-compliance-tracker) to inspect workbook previews and download the editable Excel workbook.
+2. **Read the logic behind the numbers:** [Explore the Journal](https://blog.theseusworkshop.com/) for operational guides on calculation rules, assumptions, and decision trade-offs.
+3. **Look through other operational domains:** [Browse the Workshop](https://theseusworkshop.com/) to inspect editable workbooks and free starter sheets across nine domains. Buying is optional.
+4. **Follow for the long term:** [Subscribe by email](https://theseusworkshop.com/subscribe) or follow the [RSS feed](https://blog.theseusworkshop.com/feed.xml) for quiet notes on new operational guides, free starter sheets, and domain workbooks.
 
-1. **Browse all toolkits:** [Theseus Workshop](https://theseusworkshop.com)
-2. **Read the Journal:** [learn the magic here](https://blog.theseusworkshop.com/)
-3. **subscribe to our latest updates:** [let's see what's cool next](https://theseusworkshop.com/subscribe)
+---
 
-Thank you again for being part of **Theseus Workshop**. We hope this workbook makes your packaging compliance tracking clearer, smoother, and more rewarding.
+**Theseus Workshop**  
+*Stay Curious. Choose Thoughtfully. Deliver Reliably.*
+
+Build the judgment everyday work rarely teaches.  
+**Keep thinking with Theseus Workshop.**
